@@ -258,16 +258,16 @@ export function Header() {
             <div className="flex flex-col gap-8 border-t md:border-t-0 md:border-l border-white/10 pt-8 md:pt-0 md:pl-12">
               {/* Language Selector in Mobile */}
               <div>
-                <h4 className="font-mono text-xs uppercase tracking-widest text-[#D9A441] mb-3">
+                <p className="font-mono text-xs uppercase tracking-widest text-[#D9A441] mb-3">
                   {t.mobileMenu.languageTitle}
-                </h4>
+                </p>
                 <LanguageToggle variant="mobile" />
               </div>
 
               <div>
-                <h4 className="font-mono text-xs uppercase tracking-widest text-[#D9A441] mb-2">
+                <p className="font-mono text-xs uppercase tracking-widest text-[#D9A441] mb-2">
                   {t.mobileMenu.directContact}
-                </h4>
+                </p>
                 <a
                     href="#contact"
                     onClick={() => setIsOpen(false)}
@@ -278,9 +278,9 @@ export function Header() {
               </div>
 
               <div>
-                <h4 className="font-mono text-xs uppercase tracking-widest text-[#D9A441] mb-4">
+                <p className="font-mono text-xs uppercase tracking-widest text-[#D9A441] mb-4">
                   {t.mobileMenu.socialChannels}
-                </h4>
+                </p>
                 <div className="flex flex-wrap gap-3">
                   {socialLinks.map((social) => (
                       <a

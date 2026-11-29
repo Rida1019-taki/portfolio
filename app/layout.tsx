@@ -26,6 +26,9 @@ export const metadata: Metadata = {
     ],
     authors: [{ name: "Rida Taki", url: "https://www.ridataki.dev" }],
     creator: "Rida Taki",
+    alternates: {
+        canonical: "https://www.ridataki.dev",
+    },
     openGraph: {
         title: "Rida Taki | Full Stack & Mobile Developer",
         description: "Portfolio of Rida Taki — Full Stack Developer specializing in Java, Spring Boot, React, and modern scalable web architectures.",
@@ -64,6 +67,39 @@ export const metadata: Metadata = {
     },
 };
 
+const personJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    name: "Rida Taki",
+    url: "https://www.ridataki.dev",
+    image: "https://www.ridataki.dev/photo.jpg",
+    jobTitle: "Full Stack & Mobile Developer",
+    description: "Portfolio of Rida Taki — Full Stack Developer specializing in Java, Spring Boot, React, and modern scalable web architectures.",
+    email: "takirida72@gmail.com",
+    address: {
+        "@type": "PostalAddress",
+        addressLocality: "Oued Zem",
+        addressCountry: "MA",
+    },
+    sameAs: [
+        "https://github.com/Rida1019-taki",
+        "https://www.linkedin.com/in/rida-taki-b248a3297",
+    ],
+    knowsAbout: [
+        "Java",
+        "Spring Boot",
+        "React",
+        "Next.js",
+        "Kotlin",
+        "Flutter",
+        "PostgreSQL",
+        "MySQL",
+        "Docker",
+        "Microservices",
+        "REST APIs",
+    ],
+};
+
 export default function RootLayout({
     children,
 }: Readonly<{
@@ -80,6 +116,10 @@ export default function RootLayout({
             <link
                 href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
                 rel="stylesheet"
+            />
+            <script
+                type="application/ld+json"
+                dangerouslySetInnerHTML={{ __html: JSON.stringify(personJsonLd) }}
             />
         </head>
         <body className="min-h-full flex flex-col">

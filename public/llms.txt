@@ -1,0 +1,38 @@
+# Rida Taki — Full Stack & Mobile Developer
+
+> Portfolio and personal website: https://www.ridataki.dev
+> Location: Oued Zem, Morocco
+> Contact: takirida72@gmail.com
+> GitHub: https://github.com/Rida1019-taki
+> LinkedIn: https://www.linkedin.com/in/rida-taki-b248a3297
+
+## Summary
+Rida Taki is a Full Stack and Mobile Developer specializing in high-performance enterprise backend systems (Java, Spring Boot, microservices, REST APIs), relational databases (PostgreSQL, MySQL), and modern reactive frontends (React, Next.js, TypeScript, Flutter, Kotlin). Open to full-time, contract, and collaborative opportunities.
+
+## Core Technical Skills
+- **Backend & APIs**: Java (17+), Spring Boot (Spring MVC, Spring Data JPA, Spring Security, Spring Cloud), Kotlin, Python, Go, RESTful Architecture, Microservices.
+- **Frontend & Web**: React, Next.js (App Router, SSR, Turbopack), TypeScript, JavaScript (ESNext), Tailwind CSS, HTML5, CSS3.
+- **Mobile Development**: Flutter, Dart, Kotlin Android.
+- **Databases & ORM**: PostgreSQL, MySQL, Hibernate/JPA, Redis.
+- **DevOps & Infrastructure**: Docker, Git, GitHub Actions, Linux, Vercel, CI/CD.
+- **Developer Environment**: Neovim (Lua), Linux CLI, Terminal workflow.
+
+## Featured Projects
+- **HealthCare — Système de Gestion Médicale**: Comprehensive clinical & hospital operations system featuring appointment scheduling, electronic medical records (EMR), and role-based access control. Built with Spring Boot, Java, and MySQL. URL: https://github.com/Rida1019-taki/HealthCare-Syst-me-de-Gestion_M-dicale
+- **LogiTrack**: Distributed real-time package, delivery, and fleet routing tracker with event-driven notifications. Built with Java and modular REST services. URL: https://github.com/Rida1019-taki/LogiTrack
+- **FleetFlow**: Transport enterprise fleet telemetry, vehicle dispatching, and fuel consumption optimization platform. URL: https://github.com/Rida1019-taki/FleetFlow
+
+## Certifications
+- **Cisco Certified: Introduction to Cybersecurity** (Cisco Networking Academy)
+- **Cisco Certified: IT Hardware and Systems** (Bases du Matériel Informatique, Cisco)
+- **Cisco Certified: Python Essentials 1** (Cisco / OpenEDG Python Institute)
+
+## Hackathons & Recognition
+- **FootTech National Hackathon 2026** (Oued Zem, Morocco): National sports & technology hackathon finalist. Architected and delivered a full-stack MVP combining Spring Boot, React, and Flutter.
+- **Hackathon Rally AI & Innovation 2026** (Morocco): Algorithmic & AI sprint building automated data processing pipelines and predictive REST endpoints.
+- **Hacktoberfest Hack Day 2026** (FPBM, Morocco): Open-source community hack day with MLH & DigitalOcean. Developed enterprise Java & Spring Boot solutions.
+
+## Pages & Navigation
+- Interactive Neovim Terminal Portfolio: https://www.ridataki.dev/site/
+- Interactive Code Wall & Intro: https://www.ridataki.dev/index.html
+- Curriculum Vitae (PDF): https://www.ridataki.dev/docs/Rida_Taki_CV.pdf

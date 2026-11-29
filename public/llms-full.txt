@@ -1,0 +1,68 @@
+# Rida Taki — Full Stack & Mobile Developer (Full Specification)
+
+> Portfolio: https://www.ridataki.dev
+> Neovim Interactive Experience: https://www.ridataki.dev/site/
+> Location: Oued Zem, Morocco
+> Contact: takirida72@gmail.com
+> GitHub: https://github.com/Rida1019-taki
+> LinkedIn: https://www.linkedin.com/in/rida-taki-b248a3297
+
+## Biography
+Rida Taki is a Moroccan software engineer and full-stack developer dedicated to building reliable, scalable, and secure applications. His expertise spans backend architectures with Java and Spring Boot, modern reactive frontend engineering with React and Next.js, and native/cross-platform mobile applications with Flutter and Kotlin.
+
+## Detailed Technology Stack
+### Backend & Services
+- **Java**: 17 / 21 LTS, OOP principles, Clean Architecture, Design Patterns, Multithreading, Streams, Generics.
+- **Spring Boot Ecosystem**: Spring MVC, Spring Data JPA, Spring Security (JWT / OAuth2), Spring Cloud, Spring Boot Actuator.
+- **Kotlin**: Coroutines, Flow, idiomatic null-safety, Android SDK.
+- **Python & Go**: Scripting, automation, predictive data endpoints, algorithmic optimization.
+- **API Design**: RESTful standard conventions, OpenAPI/Swagger specifications, stateless authentication, pagination, rate limiting.
+
+### Frontend & Web Engineering
+- **Next.js & React**: React 19, Server & Client Component architecture, Turbopack, Suspense, Next.js App Router.
+- **Languages**: TypeScript (strict mode), JavaScript (ESNext).
+- **Styling**: Tailwind CSS, PostCSS, responsive design, dark/light theme switching, motion transitions.
+- **Accessibility & SEO**: Semantic HTML5, WCAG 2.2 AA standards, OpenGraph, JSON-LD Schema.org Person markup.
+
+### Databases & Persistence
+- **Relational**: PostgreSQL, MySQL, MariaDB.
+- **ORM**: Hibernate, JPA, Flyway database migrations, connection pooling (HikariCP).
+- **Caching**: Redis in-memory key-value caching.
+
+### Mobile Engineering
+- **Flutter & Dart**: State management, custom animations, native device features, REST API integration.
+- **Android**: Kotlin, Jetpack libraries.
+
+### DevOps & Tools
+- **Containers**: Docker, Docker Compose, multi-stage builds.
+- **VCS & CI/CD**: Git, GitHub, Conventional Commits, GitHub Actions.
+- **Development Tooling**: Neovim with custom Lua configuration, Linux shell scripting, Postman.
+
+## Key Projects Architecture
+### 1. HealthCare — Système de Gestion Médicale
+- **Repository**: https://github.com/Rida1019-taki/HealthCare-Syst-me-de-Gestion_M-dicale
+- **Domain**: Hospital & Clinical ERP / Electronic Medical Records (EMR).
+- **Stack**: Java, Spring Boot, MySQL, Spring Data JPA, REST APIs.
+- **Key Capabilities**: Patient registration, doctor scheduling, consultation history, prescription issuance, role-based access control (Admin, Doctor, Receptionist).
+
+### 2. LogiTrack
+- **Repository**: https://github.com/Rida1019-taki/LogiTrack
+- **Domain**: Logistics, Freight & Package Dispatching.
+- **Stack**: Java, Spring Boot, REST APIs, event-driven tracking.
+- **Key Capabilities**: Real-time status pipeline, transit route checkpoint logging, barcode/tracking ID verification.
+
+### 3. FleetFlow
+- **Repository**: https://github.com/Rida1019-taki/FleetFlow
+- **Domain**: Commercial Vehicle Telemetry & Fleet Management.
+- **Stack**: Java, Spring Boot, React, interactive dashboards.
+- **Key Capabilities**: Driver assignments, maintenance alerts, operational expense and mileage monitoring.
+
+## Certifications
+- **Cisco Certified: Introduction to Cybersecurity** (Cisco Networking Academy)
+- **Cisco Certified: IT Hardware and Systems** (Bases du Matériel Informatique, Cisco)
+- **Cisco Certified: Python Essentials 1** (Cisco / OpenEDG Python Institute)
+
+## Hackathons
+- **FootTech National Hackathon 2026** (Oued Zem, Morocco) — National Finalist.
+- **Hackathon Rally AI & Innovation 2026** (Morocco) — Finalist.
+- **Hacktoberfest Hack Day 2026** (FPBM, Morocco) — Community Contributor.
