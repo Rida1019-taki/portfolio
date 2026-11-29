@@ -336,9 +336,9 @@ export default function SystemArchitecture() {
                 </div>
 
                 <div>
-                  <h4 className="text-xs font-bold font-mono text-white tracking-wide">
+                  <span className="block text-xs font-bold font-mono text-white tracking-wide">
                     {node.title.replace(/^\d+\.\s*/, "")}
-                  </h4>
+                  </span>
                   <p className="text-[10px] text-gray-400 font-mono mt-0.5 line-clamp-1">
                     {node.subtitle}
                   </p>

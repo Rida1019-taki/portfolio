@@ -880,6 +880,21 @@ export default function Home() {
 
             {/* ═══ FEATURED PROJECTS (BENTO SHOWCASE) ═══ */}
             <section id="work" className="relative mx-auto max-w-7xl px-5 py-24 sm:px-8 sm:py-32">
+              <ScrollReveal>
+                <div className="mb-14 max-w-2xl space-y-4">
+                  <span className="section-label inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-4 py-1.5 text-xs font-semibold text-[#D9A441] backdrop-blur-md">
+                    <Rocket size={14} /> {t.work.badge}
+                  </span>
+                  <h2 className="section-title text-3xl sm:text-5xl font-extrabold tracking-tight">
+                    <span className="gradient-text">{t.work.title1} </span>
+                    <br />
+                    <span className="brand-gradient-text font-extrabold tracking-tight">{t.work.title2}</span>
+                  </h2>
+                  <p className="text-base leading-relaxed text-[color:var(--muted)] sm:text-lg">
+                    {t.work.desc}
+                  </p>
+                </div>
+              </ScrollReveal>
               <ScrollReveal delay={120}>
                 <WorkShowcase
                   projects={projects}
