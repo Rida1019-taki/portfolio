@@ -1,38 +1,23 @@
 # Rida Taki — Full Stack & Mobile Developer
 
-> Portfolio and personal website: https://www.ridataki.dev
-> Location: Oued Zem, Morocco
-> Contact: takirida72@gmail.com
-> GitHub: https://github.com/Rida1019-taki
-> LinkedIn: https://www.linkedin.com/in/rida-taki-b248a3297
+> Full Stack and Mobile Developer based in Morocco, specializing in Java, Spring Boot, React, Next.js, and Kotlin. Experienced in scalable RESTful APIs, high-performance database architectures, and reactive web/mobile applications.
 
-## Summary
-Rida Taki is a Full Stack and Mobile Developer specializing in high-performance enterprise backend systems (Java, Spring Boot, microservices, REST APIs), relational databases (PostgreSQL, MySQL), and modern reactive frontends (React, Next.js, TypeScript, Flutter, Kotlin). Open to full-time, contract, and collaborative opportunities.
+Full Stack Developer based in Oued Zem, Morocco. Focused on clean REST architectures, high-performance database design, and intuitive user experiences across web and mobile.
 
-## Core Technical Skills
-- **Backend & APIs**: Java (17+), Spring Boot (Spring MVC, Spring Data JPA, Spring Security, Spring Cloud), Kotlin, Python, Go, RESTful Architecture, Microservices.
-- **Frontend & Web**: React, Next.js (App Router, SSR, Turbopack), TypeScript, JavaScript (ESNext), Tailwind CSS, HTML5, CSS3.
-- **Mobile Development**: Flutter, Dart, Kotlin Android.
-- **Databases & ORM**: PostgreSQL, MySQL, Hibernate/JPA, Redis.
-- **DevOps & Infrastructure**: Docker, Git, GitHub Actions, Linux, Vercel, CI/CD.
-- **Developer Environment**: Neovim (Lua), Linux CLI, Terminal workflow.
+## Projects
 
-## Featured Projects
-- **HealthCare — Système de Gestion Médicale**: Comprehensive clinical & hospital operations system featuring appointment scheduling, electronic medical records (EMR), and role-based access control. Built with Spring Boot, Java, and MySQL. URL: https://github.com/Rida1019-taki/HealthCare-Syst-me-de-Gestion_M-dicale
-- **LogiTrack**: Distributed real-time package, delivery, and fleet routing tracker with event-driven notifications. Built with Java and modular REST services. URL: https://github.com/Rida1019-taki/LogiTrack
-- **FleetFlow**: Transport enterprise fleet telemetry, vehicle dispatching, and fuel consumption optimization platform. URL: https://github.com/Rida1019-taki/FleetFlow
+- [HealthCare — Système de Gestion Médicale](https://github.com/Rida1019-taki/HealthCare-Syst-me-de-Gestion_M-dicale): Comprehensive clinical and hospital management ERP platform built with Java, Spring Boot, and MySQL.
+- [LogiTrack](https://github.com/Rida1019-taki/LogiTrack): Real-time package, delivery, and fleet logistics tracking engine built with Java and Spring Boot.
+- [FleetFlow](https://github.com/Rida1019-taki/FleetFlow): Enterprise fleet telemetry and commercial vehicle operations dispatching system.
 
-## Certifications
-- **Cisco Certified: Introduction to Cybersecurity** (Cisco Networking Academy)
-- **Cisco Certified: IT Hardware and Systems** (Bases du Matériel Informatique, Cisco)
-- **Cisco Certified: Python Essentials 1** (Cisco / OpenEDG Python Institute)
+## Profile & Links
 
-## Hackathons & Recognition
-- **FootTech National Hackathon 2026** (Oued Zem, Morocco): National sports & technology hackathon finalist. Architected and delivered a full-stack MVP combining Spring Boot, React, and Flutter.
-- **Hackathon Rally AI & Innovation 2026** (Morocco): Algorithmic & AI sprint building automated data processing pipelines and predictive REST endpoints.
-- **Hacktoberfest Hack Day 2026** (FPBM, Morocco): Open-source community hack day with MLH & DigitalOcean. Developed enterprise Java & Spring Boot solutions.
+- [Portfolio Website](https://www.ridataki.dev): Primary developer portfolio and personal website.
+- [Neovim Terminal Portfolio](https://www.ridataki.dev/site/): Interactive Neovim editor experience.
+- [GitHub Profile](https://github.com/Rida1019-taki): Open source repositories, contributions, and code samples.
+- [LinkedIn Profile](https://www.linkedin.com/in/rida-taki-b248a3297): Professional experience, education, and career network.
+- [Curriculum Vitae (PDF)](https://www.ridataki.dev/docs/Rida_Taki_CV.pdf): Downloadable resume of Rida Taki.
 
-## Pages & Navigation
-- Interactive Neovim Terminal Portfolio: https://www.ridataki.dev/site/
-- Interactive Code Wall & Intro: https://www.ridataki.dev/index.html
-- Curriculum Vitae (PDF): https://www.ridataki.dev/docs/Rida_Taki_CV.pdf
+## Optional
+
+- [Full Specification](https://www.ridataki.dev/llms-full.txt): Comprehensive technical stack and architectural deep-dive for AI systems.
