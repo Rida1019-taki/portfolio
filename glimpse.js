@@ -9,7 +9,7 @@ const TILE_ROWS = 13;
 const SEED_MS = 280;
 const FACE_HOLD_MS = 6000;
 const TEMPO = 0.5;
-const CYCLE = { first: [700, 1100], gap: [1000, 1000], pause: [1000, 1000], retry: 4000, restart: 7000, touchRestart: 3000 };
+const CYCLE = { first: [450, 750], gap: [1000, 1000], pause: [1000, 1000], retry: 4000, restart: 7000, touchRestart: 3000 };
 let INK = "235, 230, 219";
 let BG = "#050505";
 const GLYPHS = "░▒▓/\\<>+=*#%&@$0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ";
@@ -36,7 +36,7 @@ const NOTE_TEXT = "// Spring Boot, Java, React, and Kotlin developer.";
 const touchMode = window.matchMedia("(hover: none) and (pointer: coarse)").matches;
 // Bump when face.webm / face.mp4 / face-track.json / wall.json change. These files are fetched by script, and browsers can keep old copies of
 // script-initiated fetches even through a hard refresh; a new ?v= makes the old cache entries unreachable.
-const ASSET_V = "20261123-orig-face";
+const ASSET_V = "20261209-perf";
 const FACE_FONT_PX = 5.5;
 const EM_TOP = 1025 / 1300;
 const GLYPH_Y = 1 + FONT_PX * EM_TOP;
@@ -54,7 +54,7 @@ const TYPE_FOCUS_MS = 1400;
 const POINTER_LOCK_MS = 2500;
 const DIVE = { count: 6000, phone: 3000, buckets: 10, ms: 1700 };
 const VIEW = { cols: 112, top: 0.12, min: 18, ramp: 2 };
-const BOOT = { command: "nvim ~/Projects", blinks: 3, reveal: 700 };
+const BOOT = { command: "nvim ~/Projects", blinks: 1, reveal: 480 };
 const EDIT = { scrolloff: 3, wipe: [4, 12] };
 const VISITOR_IDLE_MS = 5000;
 const OBJECT_DWELL = 900;
@@ -720,11 +720,15 @@ function renderWall() {
   if (noteLine) {
     const noteEnd = span[0] + 5 + NOTE_TEXT.length + 1;
     const enterStart = groupStart;
-    noteRoom = enterStart - span[0] - 7;
-    noteLine.style.left = `${cellX(span[0] + 5)}px`;
-    noteLine.style.top = `${(rows - 3) * CELL_H}px`;
+    const stackNote = noteEnd + 2 > enterStart;
+    noteRoom = stackNote ? Math.max(20, span[1] - span[0] - 6) : enterStart - span[0] - 7;
+    noteLine.style.left = `${cellX(span[0] + (stackNote ? 2 : 5))}px`;
+    noteLine.style.top = `${(rows - (stackNote ? 5 : 3)) * CELL_H}px`;
     noteLine.style.bottom = "auto";
-    noteLine.style.visibility = noteEnd + 2 > enterStart ? "hidden" : "";
+    noteLine.style.maxWidth = stackNote ? `${Math.max(160, (span[1] - span[0] - 4) * CELL_W)}px` : "";
+    noteLine.style.overflow = stackNote ? "hidden" : "";
+    noteLine.style.textOverflow = stackNote ? "ellipsis" : "";
+    noteLine.style.visibility = "";
   }
   const size = cols * rows;
   if (boot.active) {
@@ -898,7 +902,7 @@ function fadeTick() {
 
 function drawCell(context, c, r) {
   const i = r * wall.cols + c;
-  const dim = (block ? 1 - 0.92 * holeAt(cellX(c) + CELL_W / 2, r * CELL_H + CELL_H / 2) : 1) * wall.fade[r];
+  const dim = (block ? 1 - 0.97 * holeAt(cellX(c) + CELL_W / 2, r * CELL_H + CELL_H / 2) : 1) * wall.fade[r];
   if (dim <= 0.004) return;
   const entry = flux.cells.get(i);
   if (entry) {
@@ -915,7 +919,8 @@ function drawCell(context, c, r) {
     alpha = fade.alpha + (alpha - fade.alpha) * k;
   }
   if (lit(c, r)) alpha = Math.min(0.95, alpha * 2.4 + 0.1);
-  drawGlyph(context, c, r, wall.chars[i], alpha * dim, tint);
+  const effAlpha = visit.theme?.light ? Math.min(0.96, alpha * 1.38 + 0.12) : alpha;
+  drawGlyph(context, c, r, wall.chars[i], effAlpha * dim, tint);
 }
 
 function clipTo(context, c0, r0, c1, r1) {
@@ -1753,6 +1758,11 @@ function drawScene(now) {
   const [rx, ry] = blockRadii();
   const [ox, oy] = blockCenter();
   const k = face?.track?.mask || 1;
+  g.save();
+  g.globalCompositeOperation = "destination-over";
+  g.fillStyle = `rgba(${rgb(BG)}, 0.88)`;
+  g.fillRect(0, 0, w, h);
+  g.restore();
   maskEllipse(g, ox - block.at.x, oy - y, rx * k, ry * k);
 }
 
@@ -2044,7 +2054,9 @@ function makeTracking(w, h) {
         g.moveTo(left ? x0 : x1, (y0 + y1) / 2);
         g.lineTo(left ? lx + width + 2 : lx - 2, ly + 4);
         g.stroke();
-        g.fillStyle = `rgba(${INK}, 0.86)`;
+        g.fillStyle = `rgba(${rgb(BG)}, 0.88)`;
+        g.fillRect(Math.round(lx) - 3, Math.round(ly) - 2, Math.ceil(width) + 6, label.length * 9 + 4);
+        g.fillStyle = `rgba(${INK}, ${visit.theme?.light ? 0.94 : 0.88})`;
         label.forEach((line, k) => g.fillText(line, Math.round(lx), Math.round(ly) + k * 9 + 8 * EM_TOP));
       }
     },
@@ -2648,7 +2660,8 @@ function drawKeyboard(g, now) {
     const at = keyboard.glow.get(code);
     const glow = at === undefined ? 0 : clamp(1 - (now - at) / 260, 0, 1);
     const hint = code === "Semicolon" && glow === 0;
-    g.fillStyle = `rgba(${glow > 0 || hint ? visit.accent : INK}, ${((hint ? 0.6 : 0.2 + 0.75 * glow) * vis).toFixed(3)})`;
+    const baseKb = visit.theme?.light ? 0.44 : 0.2;
+    g.fillStyle = `rgba(${glow > 0 || hint ? visit.accent : INK}, ${((hint ? (visit.theme?.light ? 0.82 : 0.6) : baseKb + (1 - baseKb) * glow) * vis).toFixed(3)})`;
     if (key.wide) g.fillRect(Math.round(key.x - key.wide / 2), Math.round(key.y) - (glow > 0 ? 1 : 0), Math.round(key.wide), glow > 0 ? 2 : 1);
     else g.fillText(keyboard.labels.get(code) || "", key.x, key.y + 1 + FONT_PX * keyboard.scale * (EM_TOP - 0.5));
   }
@@ -2676,7 +2689,7 @@ function drawHands(g, now) {
   g.textBaseline = "alphabetic";
   for (const hand of hands) {
     const { points } = hand;
-    g.strokeStyle = `rgba(${INK}, ${(0.4 * vis).toFixed(3)})`;
+    g.strokeStyle = `rgba(${INK}, ${((visit.theme?.light ? 0.58 : 0.4) * vis).toFixed(3)})`;
     g.beginPath();
     for (const [a, b] of HAND_LINKS) {
       g.moveTo(points[a][0], points[a][1]);
@@ -2691,11 +2704,11 @@ function drawHands(g, now) {
       g.fillRect(Math.round(x - size / 2), Math.round(y - size / 2), size, size);
     });
     const frame = handFrame(points);
-    g.strokeStyle = `rgba(${INK}, ${(0.28 * vis).toFixed(3)})`;
+    g.strokeStyle = `rgba(${INK}, ${((visit.theme?.light ? 0.45 : 0.28) * vis).toFixed(3)})`;
     g.strokeRect(Math.round(frame[0]) + 0.5, Math.round(frame[1]) + 0.5, Math.round(frame[2] - frame[0]), Math.round(frame[3] - frame[1]));
     const label = keyboard.scale < 1 ? `['hand${hand.side}:u']` : `['hand${hand.side}:u'] ${(points[0][0] / wall.width).toFixed(7)}`;
     const [lx, ly] = labelAt(hand, g.measureText(label).width, frame);
-    g.fillStyle = `rgba(${INK}, ${(0.7 * vis).toFixed(3)})`;
+    g.fillStyle = `rgba(${INK}, ${((visit.theme?.light ? 0.88 : 0.7) * vis).toFixed(3)})`;
     g.fillText(label, Math.round(lx), Math.round(ly) + 8 * EM_TOP);
   }
 }

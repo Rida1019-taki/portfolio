@@ -143,11 +143,11 @@
     "number": "#b4532a",
     "function": "#2c5d8a",
     "type": "#5a4a8a",
-    "comment": "#8c887c",
+    "comment": "#5c584e",
     "text": "#1d1c1a",
     "ident": "#22352a",
     "member": "#2c5d8a",
-    "punct": "#7f7c77"
+    "punct": "#58554d"
    },
    "cursorline": "#ece8e0"
   },
